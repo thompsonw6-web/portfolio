@@ -34,16 +34,16 @@ galleryclose.addEventListener("click", function(){
 });
 
 let photos = [
-    "alotta scan.png",
-    "Cease_Zine_Scan_1.png",
-    "Cease_Zine_Scan_2.png",
-    "Cease_Zine_Scan_3.png",
-    "Cease_Zine_Scan_4.png",
-    "Cease_Zine_Scan_5.png",
-    "Cease_Zine_Scan_6.png",
-    "Cease_Zine_Scan_7.png",
-    "Cease_Zine_Scan_8.png",
-    "Cease_Zine_Scan_9.png"
+    "alotta scan.jpg",
+    "Cease_Zine_Scan_1.jpg",
+    "Cease_Zine_Scan_2.jpg",
+    "Cease_Zine_Scan_3.jpg",
+    "Cease_Zine_Scan_4.jpg",
+    "Cease_Zine_Scan_5.jpg",
+    "Cease_Zine_Scan_6.jpg",
+    "Cease_Zine_Scan_7.jpg",
+    "Cease_Zine_Scan_8.jpg",
+    "Cease_Zine_Scan_9.jpg"
 ]
 
 let currentPhoto = 0;
@@ -78,16 +78,16 @@ closegallery500p.addEventListener("click", function() {
 });
 
 let photos500p = [
-    "500p protfolio site photo1.png",
-    "500p protfolio site photo2.png",
-    "500p protfolio site photo3.png",
-    "500 p doc 8 copy.png",
-    "500 p doc 10 copy.png",
-    "500 p doc 11 copy.png",
-    "500 p doc 13 copy.png",
-    "500 p doc 15 copy.png",
-    "500 p doc 16 copy.png",
-    "500 p doc 17 copy.png",
+    "500p protfolio site photo1.jpg",
+    "500p protfolio site photo2.jpg",
+    "500p protfolio site photo3.jpg",
+    "500 p doc 8 copy.jpg",
+    "500 p doc 10 copy.jpg",
+    "500 p doc 11 copy.jpg",
+    "500 p doc 13 copy.jpg",
+    "500 p doc 15 copy.jpg",
+    "500 p doc 16 copy.jpg",
+    "500 p doc 17 copy.jpg",
     "shoeripping.gif"
 ];
 
@@ -125,11 +125,11 @@ closegallerySixwords.addEventListener("click", function() {
 });
 
 let photosSixwords = [
-    "Sixwords_documentation.1 copy.png",
-    "Sixwords_documentation.2 copy.png",
-    "Sixwords_documentation.4 copy.png",
-    "Sixwords_documentation.5 copy.png",
-    "Sixwords_documentation.3 copy.png"
+    "Sixwords_documentation.1 copy.jpg",
+    "Sixwords_documentation.2 copy.jpg",
+    "Sixwords_documentation.4 copy.jpg",
+    "Sixwords_documentation.5 copy.jpg",
+    "Sixwords_documentation.3 copy.jpg"
 ];
 
 let currentPhotoSixwords = 0;
@@ -166,11 +166,11 @@ closegalleryBootleg.addEventListener("click", function() {
 });
 
 let photosSixwords = [
-    "Sixwords_documentation.1 copy.png",
-    "Sixwords_documentation.2 copy.png",
-    "Sixwords_documentation.4 copy.png",
-    "Sixwords_documentation.5 copy.png",
-    "Sixwords_documentation.3 copy.png"
+    "Sixwords_documentation.1 copy.jpg",
+    "Sixwords_documentation.2 copy.jpg",
+    "Sixwords_documentation.4 copy.jpg",
+    "Sixwords_documentation.5 copy.jpg",
+    "Sixwords_documentation.3 copy.jpg"
 ];
 
 let currentPhotoSixwords = 0;

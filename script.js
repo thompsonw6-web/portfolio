@@ -177,38 +177,38 @@ document.addEventListener("click", function(e) {
 }
 
 setupGallery(".ceasegallery", "#ceasethumbnail", [
-    "alotta scan.png",
-    "Cease_Zine_Scan_1.png",
-    "Cease_Zine_Scan_2.png",
-    "Cease_Zine_Scan_3.png",
-    "Cease_Zine_Scan_4.png",
-    "Cease_Zine_Scan_5.png",
-    "Cease_Zine_Scan_6.png",
-    "Cease_Zine_Scan_7.png",
-    "Cease_Zine_Scan_8.png",
-    "Cease_Zine_Scan_9.png"
+    "alotta scan.jpg",
+    "Cease_Zine_Scan_1.jpg",
+    "Cease_Zine_Scan_2.jpg",
+    "Cease_Zine_Scan_3.jpg",
+    "Cease_Zine_Scan_4.jpg",
+    "Cease_Zine_Scan_5.jpg",
+    "Cease_Zine_Scan_6.jpg",
+    "Cease_Zine_Scan_7.jpg",
+    "Cease_Zine_Scan_8.jpg",
+    "Cease_Zine_Scan_9.jpg"
 ]);
 
 setupGallery(".gallery500p", "#thumbnail500p", [
-    "500p protfolio site photo1.png",
-    "500p protfolio site photo2.png",
-    "500p protfolio site photo3.png",
-    "500 p doc 8 copy.png",
-    "500 p doc 10 copy.png",
-    "500 p doc 11 copy.png",
-    "500 p doc 13 copy.png",
-    "500 p doc 15 copy.png",
-    "500 p doc 16 copy.png",
-    "500 p doc 17 copy.png",
+    "500p protfolio site photo1.jpg",
+    "500p protfolio site photo2.jpg",
+    "500p protfolio site photo3.jpg",
+    "500 p doc 8 copy.jpg",
+    "500 p doc 10 copy.jpg",
+    "500 p doc 11 copy.jpg",
+    "500 p doc 13 copy.jpg",
+    "500 p doc 15 copy.jpg",
+    "500 p doc 16 copy.jpg",
+    "500 p doc 17 copy.jpg",
     "shoeripping.gif"
 ]);
 
 setupGallery(".gallerySixwords", "#thumbnailSixwords", [
-    "Sixwords_documentation.1 copy.png",
-    "Sixwords_documentation.2 copy.png",
-    "Sixwords_documentation.4 copy.png",
-    "Sixwords_documentation.5 copy.png",
-    "Sixwords_documentation.3 copy.png"
+    "Sixwords_documentation.1 copy.jpg",
+    "Sixwords_documentation.2 copy.jpg",
+    "Sixwords_documentation.4 copy.jpg",
+    "Sixwords_documentation.5 copy.jpg",
+    "Sixwords_documentation.3 copy.jpg"
 ]);
 
 setupGallery(".galleryBootleg", "#thumbnailBootleg", [
@@ -217,41 +217,41 @@ setupGallery(".galleryBootleg", "#thumbnailBootleg", [
 ]);
 
 setupGallery(".galleryMarkmaking", "#thumbnailMarkmaking", [
-    "mark making doc 1.png",
-    "mark making doc 2 copy.png",
-    "mark making doc 3 copy.png",
-    "mark making doc 4 copy.png",
-    "mark making doc 5 copy.png"
+    "mark making doc 1.jpg",
+    "mark making doc 2 copy.jpg",
+    "mark making doc 3 copy.jpg",
+    "mark making doc 4 copy.jpg",
+    "mark making doc 5 copy.jpg"
 ]);
 
 setupGallery(".galleryMaybe", "#thumbnailMaybe", [
-    "Small_scan1 copy.png",
-    "Small_Scan2 copy.png",
-    "Small_Scan3 copy.png",
-    "Small_scan4 copy.png",
-    "Small_scan5 copy.png",
-    "Small_scan6 copy.png",
-    "Small_scan7 copy.png",
-    "Small_scan8] copy.png",
-    "Small_scan9 copy.png", 
-    "Small_scan10 copy.png"
+    "Small_scan1 copy.jpg",
+    "Small_Scan2 copy.jpg",
+    "Small_Scan3 copy.jpg",
+    "Small_scan4 copy.jpg",
+    "Small_scan5 copy.jpg",
+    "Small_scan6 copy.jpg",
+    "Small_scan7 copy.jpg",
+    "Small_scan8] copy.jpg",
+    "Small_scan9 copy.jpg", 
+    "Small_scan10 copy.jpg"
 ]);
 
 setupGallery(".galleryBlindMe", "#thumbnailBlindMe", [
-    "Publication_Scan1 copy.png",
-    "Publication_Scan2 copy.png",
-    "Publication_Scan3 copy.png",
-    "Publication_Scan4 copy.png",
-    "Publication_Scan5 copy.png",
-    "Publication_Scan6 copy.png",
-    "Publication_Scan7 copy.png",
-    "Publication_Scan8 copy.png"
+    "Publication_Scan1 copy.jpg",
+    "Publication_Scan2 copy.jpg",
+    "Publication_Scan3 copy.jpg",
+    "Publication_Scan4 copy.jpg",
+    "Publication_Scan5 copy.jpg",
+    "Publication_Scan6 copy.jpg",
+    "Publication_Scan7 copy.jpg",
+    "Publication_Scan8 copy.jpg"
 ]);
 
 setupGallery(".galleryMarketplace", "#thumbnailMarketplace", [
     "markerplace logo finished-01 copy.png",
-    "Marketplace bussines card documentation copy.png",
-    "Marketplace shirt documentation back copy.png"
+    "Marketplace bussines card documentation copy.jpg",
+    "Marketplace shirt documentation back copy.jpg"
 ])
 
 setupGallery(".gallerySagmeister", "#thumbnailSagmeister", [
