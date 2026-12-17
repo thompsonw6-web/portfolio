@@ -453,10 +453,11 @@ body {
 .contact {
     width: 50%;
     border-top: none;
-    border: left none;
+    border-left: none;
     display: flex;
     align-items: flex-start;
     gap: 15px;
+    padding-top: 35pxs;
 }
 
 .sortoptions {
