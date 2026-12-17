@@ -1,0 +1,548 @@
+*{
+    box-sizing: border-box;
+}
+
+img{
+    max-width: 100%;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    font-family: "forma-djr-text", sans-serif;
+    font-weight: 400;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-bottom: 1px solid black;
+    font-weight: 500;
+    font-size: 32pt;
+}
+
+main{
+    display: flex;
+    flex: 1;
+    min-height: 0;
+}
+
+.sidebar{
+    width: 17%;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid black;
+}
+
+.sortby, .contact{
+    position: relative;
+}
+
+.sortby{
+    flex: 1; 
+    padding: 15px;
+    padding-top:20px;
+    padding-left: 20px;
+    font-weight: 500;
+    font-size: 18pt;
+}
+
+.contact{
+    border-top: 1px solid black;
+    padding: 15px;
+    padding-bottom: 25px;
+    padding-top: 20px;
+    font-weight: 500;
+    font-size: 18pt;
+}
+
+.projectscontainer{
+    flex: 1;
+    overflow: hidden;
+}
+
+.project{
+    min-height: 35vh;
+    display: flex;
+    border-bottom: 1px solid black;
+    padding: 15px;
+    position: relative;
+}
+
+.projectimage{
+    height: 35vh;
+    width: 40%;
+    padding-left: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.projectimage img {
+    width: auto;
+    height: 100%;
+    object-fit: contain;
+}
+
+.projectinfo{
+    padding-left: 50px;
+    padding-top: 30px;
+    width: 25%;
+}
+
+.description{
+    width: 30%;
+    padding-left: 50px;
+    padding-top: 30px;
+}
+
+.close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: white;
+    border: none;
+    border-left: 1px solid black;
+    border-bottom: 1px solid black;    border-radius: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 1;
+    font-family: inherit;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.close:hover{
+    background: black;
+    color: white;
+}
+
+.title {
+    font-weight: 500;
+    font-size: 18pt;
+    padding-bottom: 20px;
+}
+
+.date{
+    font-size: 16pt;
+}
+
+.refresh {
+    cursor: pointer;
+}
+
+.galleryclose, .aboutclose{
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: white;
+    border: none;
+    border-left: 1px solid black;
+    border-bottom: 1px solid black;    border-radius: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 1;
+    font-family: inherit;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.galleryclose:hover, .aboutclose:hover{
+    background: black;
+    color: white;
+}
+
+.gallery{
+    position: fixed;
+    z-index: 10;
+    top: 50%;
+    left: 50%;
+        transform: translate(-50%, -50%);
+    width: 75%;
+    background: white;
+    border: 1px solid black;
+    padding: 45px 100px 25px 100px;
+}
+
+img[src$="shoeripping.gif"] {
+    max-height: 80vh;
+    width: auto;
+    object-fit: contain;
+    display: block;
+    margin: auto;
+}
+
+.previous, .next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: white;
+    border: none;
+    border-radius: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 1;
+    font-family: inherit;
+    font-size: 35px;
+    font-weight: 300;
+    cursor: pointer;
+}
+
+.previous{
+    left: 35px;
+}
+
+.next{
+    right: 35px;
+}
+
+.gallerytext{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 10px;
+    font-size: 18pt;
+    font-weight: 500;
+}
+
+.gallery img {
+    max-height: 78vh;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+summary{
+    list-style: none;
+    cursor: pointer;
+}
+
+details div{
+    font-size: 14pt;
+    padding-left: 10px;
+    font-weight: 400;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.emptymessage {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.contact label {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    gap: 6px;
+    font-size: 14pt;
+}
+
+#scrolltoggle {
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    transform: translateY(2px);
+    accent-color: black;
+    cursor: pointer;
+}
+
+.surprisebox{
+    position: fixed;
+    bottom: 0;
+    right: 0;
+    background: white;
+    border: 1px solid black;
+    padding: 10px 45px 10px 25px;
+    z-index: 5;
+}
+
+#surprise{
+    font: inherit;
+    font-size: 18pt;
+    font-weight: 500;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.surpriseclose {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background: white;
+    border: none;
+    border-left: 1px solid black;
+    border-bottom: 1px solid black;    border-radius: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    line-height: 1;
+    font-family: inherit;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.surpriseclose:hover{
+    background: black;
+    color: white;
+}
+
+.contactlinks {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding-bottom: 10px;
+}
+
+.contactlinks a {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.contactdetails summary::after{
+    content: "+"
+}
+
+.mobileclose {
+    display: none;
+}
+
+.aboutpopup {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60%;
+    background: white;
+    border: 1px solid black;
+    padding: 30px;
+    z-index: 100;
+}
+
+.aboutcontent {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+
+}
+
+.aboutcontent img{
+    width: 35%;
+    height: auto;
+}
+
+.aboutbio{
+    flex: 1;
+}
+
+.abouttitle{
+    font-size:24pt;
+    margin-bottom: 20px;
+    font-size: 24pt;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.resumelink{
+    display: inline-block;
+    margin-top: 30px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 768px) {
+    
+    main{
+        flex-direction: column;
+    }
+
+.sidebar{
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid black;
+    flex-direction: row;
+    position: relative;
+}
+
+.project{
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    padding: 40px 15px 20px;
+    gap: 15px;
+}
+
+.projectimage, .projectinfo, .description {
+    width: 100%;
+    padding: 0;
+}
+
+.projectimage {
+    height: auto;
+}
+
+.project img {
+    width: 100%;
+    height: auto;
+}
+
+body {
+    height: auto;
+    overflow: auto;
+}
+
+.projectscontainer{
+    overflow: visible;
+}
+
+.title{
+    padding-bottom: 5px;
+}
+
+.date{
+    font-size: 12pt;
+}
+
+.surprisebox {
+    padding: 8px 40px 8px 15px;
+}
+
+#surprise {
+    font-size: 12pt;
+}
+
+.contact label {
+    display: none;
+}
+
+.sortby{
+    width: 50%;
+}
+
+.contact {
+    width: 50%;
+    border-top: none;
+    border: left none;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.sortoptions {
+    display: none;
+}
+
+#sorttoggle {
+    cursor: pointer;
+}
+
+#sorttoggle::after{
+    content: " +";
+}
+
+.sortoptions.open {
+    display: block;
+}
+
+.sortby .close, .contact .close {
+    display: none;
+}
+
+.mobileclose{
+    display: flex;
+}
+
+.gallery{
+    width: 95%;
+    padding: 40px 35px 10px 35px;
+}
+
+.previous {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.previous, .next{
+    font-size: 25px;
+}
+
+.gallerytext{
+    font-size: 14pt;
+    padding-top: 10px;
+}
+
+.contactlinks {
+    flex-direction: row;
+    gap: 10px;
+}
+
+.contactdetails {
+    width: 100px;
+    flex-shrink: 0;
+}
+
+.contactlinks {
+    white-space: nowrap;
+}
+
+.contact > div {
+    white-space: nowrap;
+}
+
+.aboutpopup{
+    width: 90%;
+    box-sizing: border-box;
+}
+
+.aboutcontent {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.aboutcontent img {
+    width: 120px;
+    height: auto;
+}
+
+.abouttitle {
+    font-size: 20pt;
+}
+
+.resumelink{
+    margin-top: 15px;
+}
+}
